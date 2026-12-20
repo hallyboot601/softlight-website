@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://softlight.co.jp/sitemap.xml
